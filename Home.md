@@ -1,1 +1,1 @@
-Welcome to the 5tergsfb54ty wiki! 456
+Welcome to the 5tergsfb54ty wiki!
